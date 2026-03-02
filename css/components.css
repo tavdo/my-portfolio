@@ -411,6 +411,18 @@
   width: 100%;
   height: 160px;
   background: linear-gradient(135deg, var(--color-bg-secondary) 0%, var(--color-bg-tertiary) 100%);
+  overflow: hidden;
+}
+
+.blog-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-base);
+}
+
+.blog-card:hover .blog-card__image img {
+  transform: scale(1.05);
 }
 
 .blog-card__content {
@@ -690,7 +702,7 @@ textarea.form-input {
 
 .experiment-card__image img {
   width: 100%;
-  height: 100%;
+  height: 140px;
   object-fit: cover;
   transition: var(--transition-base);
 }
