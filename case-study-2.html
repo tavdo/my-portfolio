@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Analytics Dashboard Case Study - Real-time data visualization for enterprise clients.">
+  <title>Analytics Dashboard | Case Study | Temo Tavdgiridze</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body class="page-transition">
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container nav__container">
+      <a href="index.html" class="nav__logo">Temo<span>.</span></a>
+      
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="index.html#expertise" class="nav__link">Expertise</a></li>
+        <li><a href="index.html#projects" class="nav__link">Projects</a></li>
+        <li><a href="index.html#skills" class="nav__link">Skills</a></li>
+        <li><a href="index.html#experience" class="nav__link">Experience</a></li>
+        <li><a href="index.html#blog" class="nav__link">Blog</a></li>
+        <li><a href="index.html#contact" class="nav__link">Contact</a></li>
+      </ul>
+      
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="theme-toggle__icon--dark">🌙</span>
+          <span class="theme-toggle__icon--light">☀️</span>
+        </button>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Case Study Content -->
+  <main class="case-study">
+    <div class="container container--narrow">
+      
+      <header class="case-study__header reveal">
+        <a href="index.html#projects" class="case-study__back">← Back to Projects</a>
+        <h1 class="case-study__title">Analytics Dashboard</h1>
+        <div class="case-study__tags">
+          <span class="tag">Vue.js</span>
+          <span class="tag">D3.js</span>
+          <span class="tag">Python</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">TimescaleDB</span>
+          <span class="tag">WebSocket</span>
+        </div>
+        <div class="case-study__meta">
+          <div class="case-study__meta-item">
+            <p class="case-study__meta-label">Role</p>
+            <p class="case-study__meta-value">Full-Stack Developer</p>
+          </div>
+          <div class="case-study__meta-item">
+            <p class="case-study__meta-label">Duration</p>
+            <p class="case-study__meta-value">6 months</p>
+          </div>
+          <div class="case-study__meta-item">
+            <p class="case-study__meta-label">Team Size</p>
+            <p class="case-study__meta-value">4 developers</p>
+          </div>
+        </div>
+      </header>
+      
+      <div class="case-study__image reveal">
+        📊
+      </div>
+      
+      <section class="case-study__section reveal">
+        <h2>The Challenge</h2>
+        <p>
+          An enterprise client in the logistics industry needed a real-time analytics platform 
+          to monitor their fleet operations, track KPIs, and make data-driven decisions. Their 
+          existing solution was a collection of spreadsheets and disconnected tools that couldn't 
+          keep up with their growing data needs.
+        </p>
+        <p>
+          Key challenges included:
+        </p>
+        <ul>
+          <li>Processing and visualizing millions of data points in real-time</li>
+          <li>Creating interactive charts that could handle complex aggregations</li>
+          <li>Building customizable dashboards for different user roles</li>
+          <li>Ensuring sub-second response times for data queries</li>
+          <li>Supporting data export and report generation features</li>
+        </ul>
+      </section>
+      
+      <section class="case-study__section reveal">
+        <h2>The Process</h2>
+        <p>
+          I was responsible for both the frontend visualization layer and the backend data 
+          processing pipeline. We adopted an iterative approach, delivering value incrementally 
+          while continuously gathering user feedback.
+        </p>
+        <p>
+          <strong>Phase 1: Data Architecture</strong><br>
+          Designed the data pipeline using Python and TimescaleDB for efficient time-series 
+          storage. Implemented data aggregation strategies at multiple granularities.
+        </p>
+        <p>
+          <strong>Phase 2: Visualization Framework</strong><br>
+          Built a custom charting library on top of D3.js that could handle real-time updates 
+          efficiently. Created reusable chart components for common visualization patterns.
+        </p>
+        <p>
+          <strong>Phase 3: Dashboard Builder</strong><br>
+          Developed a drag-and-drop dashboard builder that allowed users to create custom 
+          views without developer intervention.
+        </p>
+      </section>
+      
+      <section class="case-study__section reveal">
+        <h2>Technical Architecture</h2>
+        <p>
+          The system was designed as a modern data platform with clear separation between 
+          data ingestion, processing, storage, and visualization layers.
+        </p>
+        <p>
+          <strong>Key architectural decisions:</strong>
+        </p>
+        <ul>
+          <li>Used WebSocket connections for pushing real-time data updates to the frontend</li>
+          <li>Implemented a virtualized rendering system for large datasets (100k+ points)</li>
+          <li>Built a custom query builder that generated optimized SQL for complex aggregations</li>
+          <li>Used Web Workers for offloading heavy calculations from the main thread</li>
+          <li>Implemented progressive data loading with intelligent caching</li>
+          <li>Created a plugin architecture for adding new chart types</li>
+        </ul>
+      </section>
+      
+      <section class="case-study__section reveal">
+        <h2>Results</h2>
+        <p>
+          The platform transformed how the client operated their business, providing 
+          instant visibility into operations that previously required hours of manual 
+          data compilation.
+        </p>
+        
+        <div class="case-study__results">
+          <div class="case-study__result">
+            <div class="case-study__result-number">60%</div>
+            <div class="case-study__result-label">Faster Data Processing</div>
+          </div>
+          <div class="case-study__result">
+            <div class="case-study__result-number">100ms</div>
+            <div class="case-study__result-label">Average Query Response</div>
+          </div>
+          <div class="case-study__result">
+            <div class="case-study__result-number">500+</div>
+            <div class="case-study__result-label">Active Daily Users</div>
+          </div>
+        </div>
+        
+        <p style="margin-top: var(--space-8);">
+          The client reported saving 20+ hours per week on reporting tasks, and the 
+          real-time alerts helped prevent several costly operational issues.
+        </p>
+      </section>
+      
+      <section class="case-study__section reveal">
+        <h2>Key Learnings</h2>
+        <p>
+          Working with large-scale data visualization taught me the importance of 
+          performance optimization at every level of the stack. Some key takeaways:
+        </p>
+        <ul>
+          <li>Data aggregation should happen as close to the data source as possible</li>
+          <li>Canvas rendering significantly outperforms SVG for large datasets</li>
+          <li>User research is crucial for designing useful dashboard defaults</li>
+          <li>Real-time features require careful consideration of error handling and reconnection logic</li>
+        </ul>
+      </section>
+      
+      <div class="case-study__links reveal">
+        <a href="#" class="btn btn--primary">View Demo</a>
+        <a href="#" class="btn btn--secondary">View on GitHub</a>
+      </div>
+      
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__social">
+        <a href="https://github.com/tavdo/" target="_blank" rel="noopener" aria-label="GitHub">🐙</a>
+        <a href="https://www.instagram.com/tavdgiridze_temo/" target="_blank" rel="noopener" aria-label="Instagram">📸</a>
+        <a href="https://www.facebook.com/temo.tavdgiridzeee" target="_blank" rel="noopener" aria-label="Facebook">📘</a>
+      </div>
+      <p class="footer__copyright">
+        © 2026 Temo Tavdgiridze. Built with passion and lots of ☕
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/theme.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

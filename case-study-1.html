@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="E-Commerce Platform Case Study - Building a scalable marketplace handling 10k+ daily transactions.">
+  <title>E-Commerce Platform | Case Study | Temo Tavdgiridze</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body class="page-transition">
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container nav__container">
+      <a href="index.html" class="nav__logo">Temo<span>.</span></a>
+      
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="index.html#expertise" class="nav__link">Expertise</a></li>
+        <li><a href="index.html#projects" class="nav__link">Projects</a></li>
+        <li><a href="index.html#skills" class="nav__link">Skills</a></li>
+        <li><a href="index.html#experience" class="nav__link">Experience</a></li>
+        <li><a href="index.html#blog" class="nav__link">Blog</a></li>
+        <li><a href="index.html#contact" class="nav__link">Contact</a></li>
+      </ul>
+      
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="theme-toggle__icon--dark">🌙</span>
+          <span class="theme-toggle__icon--light">☀️</span>
+        </button>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Case Study Content -->
+  <main class="case-study">
+    <div class="container container--narrow">
+      
+      <header class="case-study__header reveal">
+        <a href="index.html#projects" class="case-study__back">← Back to Projects</a>
+        <h1 class="case-study__title">E-Commerce Platform</h1>
+        <div class="case-study__tags">
+          <span class="tag">React</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">Redis</span>
+          <span class="tag">Stripe</span>
+        </div>
+        <div class="case-study__meta">
+          <div class="case-study__meta-item">
+            <p class="case-study__meta-label">Role</p>
+            <p class="case-study__meta-value">Lead Frontend Engineer</p>
+          </div>
+          <div class="case-study__meta-item">
+            <p class="case-study__meta-label">Duration</p>
+            <p class="case-study__meta-value">8 months</p>
+          </div>
+          <div class="case-study__meta-item">
+            <p class="case-study__meta-label">Team Size</p>
+            <p class="case-study__meta-value">6 developers</p>
+          </div>
+        </div>
+      </header>
+      
+      <div class="case-study__image reveal">
+        🛒
+      </div>
+      
+      <section class="case-study__section reveal">
+        <h2>The Challenge</h2>
+        <p>
+          Our client, a growing retail company, needed to replace their outdated e-commerce system 
+          with a modern platform capable of handling their expanding customer base. The existing 
+          system suffered from slow page loads, frequent crashes during peak traffic, and a 
+          checkout process that resulted in high cart abandonment rates.
+        </p>
+        <p>
+          Key challenges included:
+        </p>
+        <ul>
+          <li>Supporting 10,000+ daily transactions without performance degradation</li>
+          <li>Reducing page load times from 8+ seconds to under 2 seconds</li>
+          <li>Implementing a seamless checkout experience to reduce cart abandonment</li>
+          <li>Building a scalable architecture that could grow with the business</li>
+          <li>Ensuring mobile responsiveness for the 65% of users on mobile devices</li>
+        </ul>
+      </section>
+      
+      <section class="case-study__section reveal">
+        <h2>The Process</h2>
+        <p>
+          I led the frontend architecture design and worked closely with the backend team to 
+          ensure optimal data flow and API design. We followed an agile methodology with 
+          two-week sprints and daily standups.
+        </p>
+        <p>
+          <strong>Phase 1: Discovery & Planning</strong><br>
+          Conducted user research, analyzed competitor platforms, and created detailed 
+          wireframes and prototypes. Established the technical stack and architecture patterns.
+        </p>
+        <p>
+          <strong>Phase 2: Core Development</strong><br>
+          Built the component library, implemented state management with Redux Toolkit, 
+          and created the product catalog with advanced filtering and search capabilities.
+        </p>
+        <p>
+          <strong>Phase 3: Optimization & Launch</strong><br>
+          Implemented code splitting, lazy loading, and image optimization. Conducted 
+          extensive performance testing and load testing before launch.
+        </p>
+      </section>
+      
+      <section class="case-study__section reveal">
+        <h2>Technical Architecture</h2>
+        <p>
+          The frontend was built as a single-page application using React and TypeScript, 
+          with a focus on component reusability and performance optimization.
+        </p>
+        <p>
+          <strong>Key architectural decisions:</strong>
+        </p>
+        <ul>
+          <li>Implemented server-side rendering for critical pages to improve SEO and initial load times</li>
+          <li>Used React Query for server state management with intelligent caching</li>
+          <li>Built a custom design system with 50+ reusable components</li>
+          <li>Implemented optimistic UI updates for cart operations</li>
+          <li>Used WebSocket connections for real-time inventory updates</li>
+          <li>Integrated Stripe Elements for PCI-compliant payment processing</li>
+        </ul>
+      </section>
+      
+      <section class="case-study__section reveal">
+        <h2>Results</h2>
+        <p>
+          The new platform launched successfully and exceeded all performance targets. 
+          The client saw immediate improvements in both technical metrics and business outcomes.
+        </p>
+        
+        <div class="case-study__results">
+          <div class="case-study__result">
+            <div class="case-study__result-number">45%</div>
+            <div class="case-study__result-label">Faster Load Times</div>
+          </div>
+          <div class="case-study__result">
+            <div class="case-study__result-number">30%</div>
+            <div class="case-study__result-label">Increase in Conversions</div>
+          </div>
+          <div class="case-study__result">
+            <div class="case-study__result-number">99.9%</div>
+            <div class="case-study__result-label">Uptime Achieved</div>
+          </div>
+        </div>
+        
+        <p style="margin-top: var(--space-8);">
+          Cart abandonment rate dropped from 72% to 45%, and the platform successfully 
+          handled Black Friday traffic with zero downtime—a first for the company.
+        </p>
+      </section>
+      
+      <section class="case-study__section reveal">
+        <h2>Key Learnings</h2>
+        <p>
+          This project reinforced the importance of performance-first development. 
+          Every architectural decision was evaluated through the lens of user experience 
+          and scalability. Some key takeaways:
+        </p>
+        <ul>
+          <li>Early investment in a robust component library pays dividends throughout development</li>
+          <li>Real user monitoring (RUM) data is invaluable for identifying optimization opportunities</li>
+          <li>Close collaboration between frontend and backend teams leads to better API design</li>
+          <li>Progressive enhancement ensures functionality across all devices and network conditions</li>
+        </ul>
+      </section>
+      
+      <div class="case-study__links reveal">
+        <a href="#" class="btn btn--primary">View Live Site</a>
+        <a href="#" class="btn btn--secondary">View on GitHub</a>
+      </div>
+      
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__social">
+        <a href="https://github.com/tavdo/" target="_blank" rel="noopener" aria-label="GitHub">🐙</a>
+        <a href="https://www.instagram.com/tavdgiridze_temo/" target="_blank" rel="noopener" aria-label="Instagram">📸</a>
+        <a href="https://www.facebook.com/temo.tavdgiridzeee" target="_blank" rel="noopener" aria-label="Facebook">📘</a>
+      </div>
+      <p class="footer__copyright">
+        © 2026 Temo Tavdgiridze. Built with passion and lots of ☕
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/theme.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

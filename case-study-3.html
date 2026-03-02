@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Social Messaging App Case Study - Building a real-time messaging platform with 50k+ active users.">
+  <title>Social Messaging App | Case Study | Temo Tavdgiridze</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body class="page-transition">
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container nav__container">
+      <a href="index.html" class="nav__logo">Temo<span>.</span></a>
+      
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="index.html#expertise" class="nav__link">Expertise</a></li>
+        <li><a href="index.html#projects" class="nav__link">Projects</a></li>
+        <li><a href="index.html#skills" class="nav__link">Skills</a></li>
+        <li><a href="index.html#experience" class="nav__link">Experience</a></li>
+        <li><a href="index.html#blog" class="nav__link">Blog</a></li>
+        <li><a href="index.html#contact" class="nav__link">Contact</a></li>
+      </ul>
+      
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="theme-toggle__icon--dark">🌙</span>
+          <span class="theme-toggle__icon--light">☀️</span>
+        </button>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Case Study Content -->
+  <main class="case-study">
+    <div class="container container--narrow">
+      
+      <header class="case-study__header reveal">
+        <a href="index.html#projects" class="case-study__back">← Back to Projects</a>
+        <h1 class="case-study__title">Social Messaging App</h1>
+        <div class="case-study__tags">
+          <span class="tag">React Native</span>
+          <span class="tag">GraphQL</span>
+          <span class="tag">AWS</span>
+          <span class="tag">DynamoDB</span>
+          <span class="tag">Lambda</span>
+          <span class="tag">AppSync</span>
+        </div>
+        <div class="case-study__meta">
+          <div class="case-study__meta-item">
+            <p class="case-study__meta-label">Role</p>
+            <p class="case-study__meta-value">Mobile Lead Developer</p>
+          </div>
+          <div class="case-study__meta-item">
+            <p class="case-study__meta-label">Duration</p>
+            <p class="case-study__meta-value">10 months</p>
+          </div>
+          <div class="case-study__meta-item">
+            <p class="case-study__meta-label">Team Size</p>
+            <p class="case-study__meta-value">8 developers</p>
+          </div>
+        </div>
+      </header>
+      
+      <div class="case-study__image reveal">
+        💬
+      </div>
+      
+      <section class="case-study__section reveal">
+        <h2>The Challenge</h2>
+        <p>
+          A startup aimed to create a social messaging platform targeting young professionals, 
+          combining the best features of messaging apps with social networking capabilities. 
+          The app needed to deliver a seamless, real-time experience while scaling to support 
+          rapid user growth.
+        </p>
+        <p>
+          Key challenges included:
+        </p>
+        <ul>
+          <li>Building a cross-platform mobile app for iOS and Android with native performance</li>
+          <li>Implementing real-time messaging with sub-100ms delivery times</li>
+          <li>Supporting media sharing, voice messages, and read receipts</li>
+          <li>Creating a scalable serverless backend that could handle viral growth</li>
+          <li>Ensuring end-to-end encryption for user privacy</li>
+        </ul>
+      </section>
+      
+      <section class="case-study__section reveal">
+        <h2>The Process</h2>
+        <p>
+          As the mobile lead, I architected the React Native application and coordinated 
+          closely with the backend team on API design. We prioritized user experience and 
+          performance from day one.
+        </p>
+        <p>
+          <strong>Phase 1: Core Messaging</strong><br>
+          Built the foundational messaging infrastructure using GraphQL subscriptions 
+          through AWS AppSync. Implemented optimistic updates for instant feedback.
+        </p>
+        <p>
+          <strong>Phase 2: Rich Media</strong><br>
+          Added support for image/video sharing with compression, voice messages with 
+          waveform visualization, and link previews with metadata extraction.
+        </p>
+        <p>
+          <strong>Phase 3: Social Features</strong><br>
+          Implemented user profiles, friend discovery, group chats, and notification 
+          systems. Added end-to-end encryption using the Signal protocol.
+        </p>
+      </section>
+      
+      <section class="case-study__section reveal">
+        <h2>Technical Architecture</h2>
+        <p>
+          The app was built on a serverless architecture using AWS services, allowing 
+          for automatic scaling and cost-effective operations during the growth phase.
+        </p>
+        <p>
+          <strong>Key architectural decisions:</strong>
+        </p>
+        <ul>
+          <li>Used React Native with TypeScript for type-safe cross-platform development</li>
+          <li>Implemented offline-first architecture with local SQLite storage</li>
+          <li>Built a custom message queue system for reliable delivery guarantees</li>
+          <li>Used AWS AppSync for real-time subscriptions with automatic reconnection</li>
+          <li>Implemented image optimization pipeline using Lambda and CloudFront</li>
+          <li>Created a modular notification system supporting push, in-app, and email</li>
+        </ul>
+      </section>
+      
+      <section class="case-study__section reveal">
+        <h2>Results</h2>
+        <p>
+          The app launched successfully on both app stores and quickly gained traction 
+          through word-of-mouth. The technical foundation we built enabled rapid 
+          feature iteration without sacrificing performance.
+        </p>
+        
+        <div class="case-study__results">
+          <div class="case-study__result">
+            <div class="case-study__result-number">99.9%</div>
+            <div class="case-study__result-label">Uptime Achieved</div>
+          </div>
+          <div class="case-study__result">
+            <div class="case-study__result-number">&lt;100ms</div>
+            <div class="case-study__result-label">Message Delivery</div>
+          </div>
+          <div class="case-study__result">
+            <div class="case-study__result-number">50k+</div>
+            <div class="case-study__result-label">Active Users</div>
+          </div>
+        </div>
+        
+        <p style="margin-top: var(--space-8);">
+          The app maintained a 4.8-star rating on both app stores, with users 
+          particularly praising the app's speed and reliability compared to competitors.
+        </p>
+      </section>
+      
+      <section class="case-study__section reveal">
+        <h2>Key Learnings</h2>
+        <p>
+          Building a real-time messaging app taught me invaluable lessons about 
+          distributed systems, mobile performance, and user experience. Some key takeaways:
+        </p>
+        <ul>
+          <li>Offline-first architecture is crucial for mobile apps—users expect functionality without network</li>
+          <li>Optimistic UI updates are essential for perceived performance in real-time apps</li>
+          <li>Proper error handling and retry logic make the difference between good and great UX</li>
+          <li>Performance profiling on low-end devices reveals issues that don't appear on flagship phones</li>
+        </ul>
+      </section>
+      
+      <div class="case-study__links reveal">
+        <a href="#" class="btn btn--primary">View on App Store</a>
+        <a href="#" class="btn btn--secondary">View on GitHub</a>
+      </div>
+      
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__social">
+        <a href="https://github.com/tavdo/" target="_blank" rel="noopener" aria-label="GitHub">🐙</a>
+        <a href="https://www.instagram.com/tavdgiridze_temo/" target="_blank" rel="noopener" aria-label="Instagram">📸</a>
+        <a href="https://www.facebook.com/temo.tavdgiridzeee" target="_blank" rel="noopener" aria-label="Facebook">📘</a>
+      </div>
+      <p class="footer__copyright">
+        © 2026 Temo Tavdgiridze. Built with passion and lots of ☕
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/theme.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
